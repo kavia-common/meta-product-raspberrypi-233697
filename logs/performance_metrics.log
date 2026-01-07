@@ -130,3 +130,72 @@
 2026-01-06 15:55:09,300 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 158, Duration: 0ms
 2026-01-06 15:55:25,038 - Knowledge - INFO - Saving knowledge to Redis...
 2026-01-06 15:55:25,270 - Knowledge - INFO - Knowledge saved to Redis successfully
+2026-01-07 02:49:20,461 - Knowledge - INFO - Created shared MongoDB connection pool
+2026-01-07 02:49:20,797 - Knowledge - INFO - Starting Knowledge Graph processing with 20 threads
+2026-01-07 02:49:20,986 - Knowledge - INFO - Initial configuration: chunk_size=65536, max_cache_size=500
+2026-01-07 02:49:21,161 - Knowledge - INFO - Knowledge Graph concurrency configuration: workers=20, max_batch_size=10, max_concurrent_llm_calls=50
+2026-01-07 02:49:22,150 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2026-01-07 02:49:22,305 - Knowledge - WARNING - ❌ load_from_redis method not found - Redis support not attached
+2026-01-07 02:49:22,498 - Knowledge - INFO - load persisted knowledge: begin
+2026-01-07 02:49:22,829 - Knowledge - INFO - Persisted knowledge files in /app/data/rdk7542/233697/b78702f/meta-product-raspberrypi-233697/.knowledge have been renamed to use .json
+2026-01-07 02:49:23,061 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/meta-product-raspberrypi-233697.git:refs/tags/4.1.2
+2026-01-07 02:49:23,246 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fb743b0e110>
+2026-01-07 02:49:23,725 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/meta-product-raspberrypi-233697.git:refs/tags/4.1.2
+2026-01-07 02:49:23,910 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fb743b0e110>
+2026-01-07 02:49:24,118 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/233697/b78702f/meta-product-raspberrypi-233697/conf/machine/include/product.inc
+2026-01-07 02:49:24,406 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 150ms
+2026-01-07 02:49:25,916 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: conf/machine/include/product.inc, Duration: 1277ms
+2026-01-07 02:49:26,099 - Knowledge - INFO - persist search terms embedding for conf/machine/include/product.inc
+2026-01-07 02:49:26,264 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/233697/b78702f/meta-product-raspberrypi-233697/conf/machine/include/product.inc
+2026-01-07 02:49:26,429 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/meta-product-raspberrypi-233697.git:refs/tags/4.1.2
+2026-01-07 02:49:26,602 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fb743b0e110>
+2026-01-07 02:49:26,899 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/meta-product-raspberrypi-233697.git:refs/tags/4.1.2
+2026-01-07 02:49:27,096 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fb743b0e110>
+2026-01-07 02:49:27,301 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/233697/b78702f/meta-product-raspberrypi-233697/README.md
+2026-01-07 02:49:27,561 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 100ms
+2026-01-07 02:49:28,127 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: README.md, Duration: 410ms
+2026-01-07 02:49:28,283 - Knowledge - INFO - persist search terms embedding for README.md
+2026-01-07 02:49:28,460 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/233697/b78702f/meta-product-raspberrypi-233697/README.md
+2026-01-07 02:49:28,643 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/meta-product-raspberrypi-233697.git:refs/tags/4.1.2
+2026-01-07 02:49:28,828 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fb743b0e110>
+2026-01-07 02:49:29,082 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/meta-product-raspberrypi-233697.git:refs/tags/4.1.2
+2026-01-07 02:49:29,400 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fb743b0e110>
+2026-01-07 02:49:29,574 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/233697/b78702f/meta-product-raspberrypi-233697/conf/machine/include/preferred_provider.inc
+2026-01-07 02:49:29,834 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 105ms
+2026-01-07 02:49:30,434 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: conf/machine/include/preferred_provider.inc, Duration: 440ms
+2026-01-07 02:49:30,644 - Knowledge - INFO - persist search terms embedding for conf/machine/include/preferred_provider.inc
+2026-01-07 02:49:30,874 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/233697/b78702f/meta-product-raspberrypi-233697/conf/machine/include/preferred_provider.inc
+2026-01-07 02:49:31,060 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/meta-product-raspberrypi-233697.git:refs/tags/4.1.2
+2026-01-07 02:49:31,249 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fb743b0e110>
+2026-01-07 02:49:31,518 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/meta-product-raspberrypi-233697.git:refs/tags/4.1.2
+2026-01-07 02:49:31,678 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fb743b0e110>
+2026-01-07 02:49:31,857 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/233697/b78702f/meta-product-raspberrypi-233697/CHANGELOG.md
+2026-01-07 02:49:32,155 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 131ms
+2026-01-07 02:49:32,730 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: CHANGELOG.md, Duration: 412ms
+2026-01-07 02:49:32,900 - Knowledge - INFO - persist search terms embedding for CHANGELOG.md
+2026-01-07 02:49:33,090 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/233697/b78702f/meta-product-raspberrypi-233697/CHANGELOG.md
+2026-01-07 02:49:33,278 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/meta-product-raspberrypi-233697.git:refs/tags/4.1.2
+2026-01-07 02:49:33,450 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fb743b0e110>
+2026-01-07 02:49:33,679 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/meta-product-raspberrypi-233697.git:refs/tags/4.1.2
+2026-01-07 02:49:33,848 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fb743b0e110>
+2026-01-07 02:49:34,080 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/233697/b78702f/meta-product-raspberrypi-233697/CONTRIBUTING.md
+2026-01-07 02:49:34,376 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 149ms
+2026-01-07 02:49:34,835 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: CONTRIBUTING.md, Duration: 286ms
+2026-01-07 02:49:35,001 - Knowledge - INFO - persist search terms embedding for CONTRIBUTING.md
+2026-01-07 02:49:35,189 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/233697/b78702f/meta-product-raspberrypi-233697/CONTRIBUTING.md
+2026-01-07 02:49:35,349 - Knowledge - INFO - Loaded 5 files from persisted knowledge
+2026-01-07 02:49:35,490 - Knowledge - INFO - load persisted knowledge: end
+2026-01-07 02:49:35,687 - Knowledge - INFO - Redis support added with prefix knowledge:b78702f:
+2026-01-07 02:49:35,931 - Knowledge - INFO - Starting knowledge initialization for ID: SJxETM-b78702f
+2026-01-07 02:49:36,087 - Knowledge - INFO - 🔍 Checking Redis for build_id: b78702f
+2026-01-07 02:49:36,249 - Knowledge - INFO - 🔍 Full session ID: SJxETM-b78702f
+2026-01-07 02:49:36,402 - Knowledge - INFO - 🔍 Redis prefix will be: knowledge:b78702f:
+2026-01-07 02:49:36,574 - Knowledge - INFO - 🔍 Using attached load_from_redis() method
+2026-01-07 02:49:36,712 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2026-01-07 02:49:36,862 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b78702f
+2026-01-07 02:49:37,047 - Knowledge - INFO - ✅ Redis cache found! Loading knowledge...
+2026-01-07 02:49:37,186 - Knowledge - INFO - ✅ Successfully loaded from Redis: 5 files
+2026-01-07 02:49:37,343 - Knowledge - INFO - ✅ Redis load complete: 5 files in 0.77s
+2026-01-07 02:49:37,528 - Knowledge - INFO - ⚡ Total Redis path: 0.77s (vs ~300s from disk)
+2026-01-07 02:50:07,777 - Knowledge - INFO - Saving knowledge to Redis...
+2026-01-07 02:50:07,979 - Knowledge - INFO - Knowledge saved to Redis successfully
